@@ -22,7 +22,7 @@ import {
 const EXPERT_DATA = {
   name: "Dra. Isabella Sales",
   profession: "Facetas em Resina | Botox | Preenchimento Labial",
-  city: "Minas Gerais",
+  city: "Itajubá - MG",
   whatsapp: "https://api.whatsapp.com/send/?phone=5535997787117&text=Olá%21+Quero+marcar+uma+consulta.&type=phone_number&app_absent=0",
   instagram: "https://www.instagram.com/dra.isasalles/",
   heroImage: "https://i.imgur.com/gQnFp8b.jpeg",
